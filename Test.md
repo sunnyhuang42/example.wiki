@@ -1,1 +1,1 @@
-请注意看本页面的网址，并与另一个 [测试]() 页面对比。
+请注意看本页面的网址，并与另一个 [测试](https://github.com/ishanshan/example/wiki/%E6%B5%8B%E8%AF%95) 页面对比。
